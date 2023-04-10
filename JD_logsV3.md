@@ -1,7 +1,4 @@
----
-title: "JD_logsV3"
-weight: 10
----
+
 
 Pages |
 --- |
