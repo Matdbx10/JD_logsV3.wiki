@@ -11,8 +11,8 @@ Pages |
 
 Downloads |
 --- |
-[Latest Version](github.com/Matdbx10/JD_logsV3) |
-[Beta Version](github.com/Matdbx10/JD_logsV3) - Soon™️ |
+[Latest Version](https://github.com/Matdbx10/JD_logsV3) |
+[Beta Version](https://github.com/Matdbx10/JD_logsV3) - Soon™️ |
 
 Info | |
 -- | -- |
