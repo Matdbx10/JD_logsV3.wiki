@@ -11,8 +11,8 @@ Pages |
 
 Downloads |
 --- |
-[Latest Version](github.com/prefech/JD_logsV3) |
-[Beta Version](github.com/prefech/JD_logsV3) - Soon™️ |
+[Latest Version](github.com/Matdbx10/JD_logsV3) |
+[Beta Version](github.com/Matdbx10/JD_logsV3) - Soon™️ |
 
 Info | |
 -- | -- |
@@ -20,4 +20,4 @@ Code is accessible | Yes |
 Subscription-based | No |
 Price | Free |
 Requirements | [Full List Here](./requirments) |
-Support | Yes, we have a [Discord](https://discord.gg/prefech) server at your disposal
+Support | No support
