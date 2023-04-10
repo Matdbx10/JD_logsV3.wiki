@@ -19,6 +19,5 @@ ensure JD_logsV3
 8. Go to your discord where you invited the bot (*The one where you want your new main logs to be.*) and use the command `!jdlogs setup`.
 9. Restart your server and you will see the logs on your discord.
 
-{{% notice info%}}
 If you have any issues installing after this you can make a ticket on our discord and we're happy to help: https://prefech.com/discord
-{{% /notice %}}
+
